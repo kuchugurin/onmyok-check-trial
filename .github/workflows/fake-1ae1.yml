@@ -1,0 +1,7 @@
+on: pull_request
+jobs:
+  fake:
+    name: OnMyOK
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
